@@ -1,0 +1,4 @@
+# Evitar archivos de entorno y volúmenes
+.env
+node_modules/
+.n8n/
