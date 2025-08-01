@@ -1,0 +1,4 @@
+# NOTAS
+
+1-  OJO como hago para guardar la persisntecia de workflows de n8n cual es la mejor forma de hacerlo.
+2 - Como se trabana en equipo en n8n si no puedo compartir o subir a git la carperta de los worflows de n8n
